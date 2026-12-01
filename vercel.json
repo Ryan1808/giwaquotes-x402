@@ -1,8 +1,28 @@
 {
   "rewrites": [
-    { "source": "/openapi.json", "destination": "/api/openapi" },
-    { "source": "/pabal/health", "destination": "/api/pabal/health" },
-    { "source": "/pabal/execute", "destination": "/api/pabal/execute" },
-    { "source": "/", "destination": "/api/index" }
+    {
+      "source": "/openapi.json",
+      "destination": "/api/openapi"
+    },
+    {
+      "source": "/pabal/health",
+      "destination": "/api/pabal/health"
+    },
+    {
+      "source": "/pabal/execute",
+      "destination": "/api/pabal/execute"
+    },
+    {
+      "source": "/moon/health",
+      "destination": "/api/moon/health"
+    },
+    {
+      "source": "/moon/execute",
+      "destination": "/api/moon/execute"
+    },
+    {
+      "source": "/",
+      "destination": "/api/index"
+    }
   ]
 }
